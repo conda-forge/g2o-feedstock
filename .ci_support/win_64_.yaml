@@ -1,16 +1,20 @@
 c_compiler:
-- gcc
+- vs
 c_compiler_version:
-- '7'
+- '2022'
+c_stdlib:
+- vs
 channel_sources:
-- conda-forge,defaults
+- conda-forge
 channel_targets:
 - conda-forge main
 cxx_compiler:
-- gxx
+- vs
 cxx_compiler_version:
-- '7'
-docker_image:
-- condaforge/linux-anvil-comp7
+- '2022'
 suitesparse:
-- '5.6'
+- '7'
+target_platform:
+- win-64
+vc:
+- '14'
